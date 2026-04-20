@@ -1,0 +1,95 @@
+⚠ Attempted to load @next/swc-win32-x64-msvc, but an error occurred: Une strat�gie de contr�le d�application a bloqu� ce fichier.
+\\?\C:\Users\abdel\OneDrive\Desktop\projet-touriste\frontend\node_modules\@next\swc-win32-x64-msvc\next-swc.win32-x64-msvc.node
+⨯ ./app/login/page.tsx
+Error:   x Expected ',', got '}'
+     ,-[C:\Users\abdel\OneDrive\Desktop\projet-touriste\frontend\app\login\page.tsx:147:1]
+ 144 |         </Card>
+ 145 |     </div>
+ 146 |     </main>
+ 147 | }
+     : ^
+     `----
+
+Caused by:
+    0: failed to process js file
+    1: Syntax Error
+    at wasm.wasm.__wbindgen_error_new externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35092]:0x14cb866)
+    at wasm.wasm.wasm[1883d881a7905053]::transform_sync (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[1005]:0x666203)
+    at wasm.wasm.wasm_bindgen_futures[9d7b310d6153a321]::future_to_promise::<wasm[1883d881a7905053]::transform::{closure#0}>::{closure#0}::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[13850]:0x11b9878)
+    at wasm.wasm.<wasm_bindgen_futures[9d7b310d6153a321]::queue::Queue>::new::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[9603]:0xff85b8)
+    at wasm.wasm.<dyn core[f69e0e472a72c355]::ops::function::FnMut<(_,), Output = _> as wasm_bindgen[d64814e1a33cf728]::closure::WasmClosure>::describe::invoke::<wasm_bindgen[d64814e1a33cf728]::JsValue, ()> (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[34561]:0x14c7a1b)
+    at wasm.wasm.closure5233 externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35955]:0x14d0e94)
+Import trace for requested module:
+./app/login/page.tsx
+⨯ ./app/login/page.tsx
+Error:   x 'import', and 'export' cannot be used outside of module code
+    ,-[C:\Users\abdel\OneDrive\Desktop\projet-touriste\frontend\app\login\page.tsx:29:1]
+ 26 |     event.preventDefault();
+ 27 |     const formData = new FormData(event.currentTarget);
+ 28 |     const email = formData.get("email") as string;
+ 29 |   import { ChevronLeft, LogOut } from "lucide-react";
+    :   ^^^^^^
+ 30 |     const lastName = (formData.get("lastName") as string) || "";
+ 31 | 
+ 31 |   import { LoginForm } from "@/components/auth/login-form";
+    `----
+
+Caused by:
+    0: failed to process js file
+    1: Syntax Error
+    at wasm.wasm.__wbindgen_error_new externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35092]:0x14cb866)
+    at wasm.wasm.wasm[1883d881a7905053]::transform_sync (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[1005]:0x666203)
+    at wasm.wasm.wasm_bindgen_futures[9d7b310d6153a321]::future_to_promise::<wasm[1883d881a7905053]::transform::{closure#0}>::{closure#0}::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[13850]:0x11b9878)
+    at wasm.wasm.<wasm_bindgen_futures[9d7b310d6153a321]::queue::Queue>::new::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[9603]:0xff85b8)
+    at wasm.wasm.<dyn core[f69e0e472a72c355]::ops::function::FnMut<(_,), Output = _> as wasm_bindgen[d64814e1a33cf728]::closure::WasmClosure>::describe::invoke::<wasm_bindgen[d64814e1a33cf728]::JsValue, ()> (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[34561]:0x14c7a1b)
+    at wasm.wasm.closure5233 externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35955]:0x14d0e94)
+Import trace for requested module:
+./app/login/page.tsx
+⨯ ./app/login/page.tsx
+Error:   x 'import', and 'export' cannot be used outside of module code
+    ,-[C:\Users\abdel\OneDrive\Desktop\projet-touriste\frontend\app\login\page.tsx:29:1]
+ 26 |     event.preventDefault();
+ 27 |     const formData = new FormData(event.currentTarget);
+ 28 |     const email = formData.get("email") as string;
+ 29 |   import { ChevronLeft, LogOut } from "lucide-react";
+    :   ^^^^^^
+ 30 |     const lastName = (formData.get("lastName") as string) || "";
+ 31 | 
+ 31 |   import { LoginForm } from "@/components/auth/login-form";
+    `----
+
+Caused by:
+    0: failed to process js file
+    1: Syntax Error
+    at wasm.wasm.__wbindgen_error_new externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35092]:0x14cb866)
+    at wasm.wasm.wasm[1883d881a7905053]::transform_sync (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[1005]:0x666203)
+    at wasm.wasm.wasm_bindgen_futures[9d7b310d6153a321]::future_to_promise::<wasm[1883d881a7905053]::transform::{closure#0}>::{closure#0}::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[13850]:0x11b9878)
+    at wasm.wasm.<wasm_bindgen_futures[9d7b310d6153a321]::queue::Queue>::new::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[9603]:0xff85b8)
+    at wasm.wasm.<dyn core[f69e0e472a72c355]::ops::function::FnMut<(_,), Output = _> as wasm_bindgen[d64814e1a33cf728]::closure::WasmClosure>::describe::invoke::<wasm_bindgen[d64814e1a33cf728]::JsValue, ()> (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[34561]:0x14c7a1b)
+    at wasm.wasm.closure5233 externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35955]:0x14d0e94)
+Import trace for requested module:
+./app/login/page.tsx
+⨯ ./app/login/page.tsx
+Error:   x 'import', and 'export' cannot be used outside of module code
+    ,-[C:\Users\abdel\OneDrive\Desktop\projet-touriste\frontend\app\login\page.tsx:29:1]
+ 26 |     event.preventDefault();
+ 27 |     const formData = new FormData(event.currentTarget);
+ 28 |     const email = formData.get("email") as string;
+ 29 |   import { ChevronLeft, LogOut } from "lucide-react";
+    :   ^^^^^^
+ 30 |     const lastName = (formData.get("lastName") as string) || "";
+ 31 | 
+ 31 |   import { LoginForm } from "@/components/auth/login-form";
+    `----
+
+Caused by:
+    0: failed to process js file
+    1: Syntax Error
+    at wasm.wasm.__wbindgen_error_new externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35092]:0x14cb866)
+    at wasm.wasm.wasm[1883d881a7905053]::transform_sync (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[1005]:0x666203)
+    at wasm.wasm.wasm_bindgen_futures[9d7b310d6153a321]::future_to_promise::<wasm[1883d881a7905053]::transform::{closure#0}>::{closure#0}::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[13850]:0x11b9878)
+    at wasm.wasm.<wasm_bindgen_futures[9d7b310d6153a321]::queue::Queue>::new::{closure#0} (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[9603]:0xff85b8)
+    at wasm.wasm.<dyn core[f69e0e472a72c355]::ops::function::FnMut<(_,), Output = _> as wasm_bindgen[d64814e1a33cf728]::closure::WasmClosure>::describe::invoke::<wasm_bindgen[d64814e1a33cf728]::JsValue, ()> (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[34561]:0x14c7a1b)
+    at wasm.wasm.closure5233 externref shim (wasm://wasm/wasm.wasm-0849fe6e:wasm-function[35955]:0x14d0e94)
+Import trace for requested module:
+./app/login/page.tsx

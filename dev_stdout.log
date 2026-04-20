@@ -1,0 +1,18 @@
+
+> frontend@0.1.0 dev
+> next dev --webpack
+
+▲ Next.js 16.2.3 (webpack)
+- Local:         http://localhost:3000
+- Network:       http://192.168.1.41:3000
+✓ Ready in 656ms
+  Skipping creating a lockfile at C:\Users\abdel\OneDrive\Desktop\projet-touriste\frontend\.next\dev\lock because we're using WASM bindings
+
+○ Compiling /login ...
+ GET /login 200 in 825ms (next.js: 371ms, application-code: 454ms)
+ GET /login 200 in 44ms (next.js: 4ms, application-code: 40ms)
+ GET /login 200 in 38ms (next.js: 2ms, application-code: 36ms)
+ GET /login 200 in 41ms (next.js: 2ms, application-code: 39ms)
+ GET /login 200 in 42ms (next.js: 2ms, application-code: 40ms)
+ GET /login 200 in 41ms (next.js: 3ms, application-code: 38ms)
+ GET / 200 in 1515ms (next.js: 1201ms, application-code: 313ms)
